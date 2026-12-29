@@ -3,49 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Naam Jap</title>
-  <meta name="description" content="Official Privacy Policy for the Naam Jap Android app (com.naamjap.app.naam_jap). Learn what stays on your device, how Google AdMob and Firebase SDKs work, and your privacy controls." />
-  <link rel="canonical" href="https://naamjap.app/privacy-policy/" />
+  <title>Privacy policy | Naam Jap</title>
+  <meta name="description" content="You can count Jap and keep a practice history on your phone without signing in. Online services are described below so you can decide which to use." />
+  <link rel="canonical" href="https://naam-jap-1.netlify.app/privacy-policy/" />
 
-  <meta property="og:title" content="Privacy Policy — Naam Jap" />
-  <meta property="og:description" content="Official Privacy Policy explaining local on-device Sadhana storage, Google AdMob advertising, Firebase services, and user privacy controls in Naam Jap." />
+  <meta property="og:title" content="Privacy policy" />
+  <meta property="og:description" content="You can count Jap and keep a practice history on your phone without signing in. Online services are described below so you can decide which to use." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://naamjap.app/privacy-policy/" />
+  <meta property="og:url" content="https://naam-jap-1.netlify.app/privacy-policy/" />
   <meta property="og:site_name" content="Naam Jap" />
-  <meta property="og:image" content="https://naamjap.app/logo/appicon.png" />
+  <meta property="og:image" content="https://naam-jap-1.netlify.app/logo/appicon.png" />
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico" />
   <link rel="icon" type="image/png" sizes="128x128" href="../logo/appicon-128.png" />
   <link rel="apple-touch-icon" href="../logo/appicon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="../style.css" />
+  <meta name="theme-color" content="#fffcf5" />
+  <link rel="stylesheet" href="/style.css" />
+  <script defer src="/script.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="ambient-glow" aria-hidden="true"></div>
-
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <div class="header-content">
-      <a href="../" class="logo-brand">
-        <picture>
-          <source srcset="../logo/appicon-128.webp" type="image/webp" />
-          <img src="../logo/appicon-128.png" alt="Naam Jap Logo" class="app-logo" width="44" height="44" />
-        </picture>
-        <span class="brand-name">Naam <span>Jap</span></span>
-      </a>
-
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Primary Navigation">
-          <a href="../" class="nav-link">Home</a>
-          <a href="../faq/" class="nav-link">FAQ</a>
-          <a href="../support/" class="nav-link">Support</a>
-          <a href="../privacy-policy/" class="nav-link active" aria-current="page">Privacy</a>
-        </nav>
-        <span class="badge-app">Official Website</span>
+    <div class="wrap topbar">
+      <a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+      <nav id="nav" aria-label="Main"><a href="/">Home</a><a href="/#features">Features</a><a href="/#how-it-works">How it works</a><a href="/blog/">Guides</a><a href="/faq/">FAQ</a></nav>
+      <div class="tools">
+        <a class="support-link" href="/support/">Support</a>
+        <a class="button primary compact" href="/#screens"><svg class="icon icon-phone" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>App screens</a>
+        <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon icon-menu" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon icon-close" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
       </div>
     </div>
   </header>
@@ -54,20 +41,53 @@
     <div class="doc-container">
       <div class="doc-header">
         <a href="../" class="doc-breadcrumb">&larr; Back to Home</a>
-        <h1>Privacy Policy</h1>
-        <p class="doc-lead">This Privacy Policy explains how the <strong>Naam Jap</strong> mobile application handles information on your device and through third-party Google AdMob and Firebase services.</p>
-        <div class="doc-meta-pills">
-          <span class="meta-pill">App Name: Naam Jap</span>
-          <span class="meta-pill">Package ID: com.naamjap.app.naam_jap</span>
-          <span class="meta-pill">Effective Date: November 12, 2026</span>
-          <span class="meta-pill">Last Updated: November 12, 2026</span>
-        </div>
+        <h1>Privacy policy</h1>
+        <p class="doc-lead">You can count Jap and keep a practice history on your phone without signing in. Online services are described below so you can decide which to use.</p>
+        <p class="article-meta">Updated 28 December 2026</p>
       </div>
-
       <article class="doc-card">
+        <p class="notice-banner">These details cover the optional voice and account features in the new Android app. Earlier versions used local practice storage. <a href="#direct-apk">Read the earlier privacy policy</a>.</p>
+        <section class="doc-section">
+          <h2>Practice on this phone</h2>
+          <p>Naam Jap stores your chosen mantras, counts, sessions, goals, reminder times, settings and any profile name or picture you provide. Android schedules reminders locally. If you share a card, the destination you choose receives the card. Android may transfer legacy preferences through device backup or migration.</p>
+        </section>
+        <section class="doc-section">
+          <h2>Voice practice</h2>
+          <p>AI Jap asks for microphone access. The first setup downloads the Hindi recognition model from Alpha Cephei. That server receives normal connection information such as your IP address. Speech recognition runs on your phone during listening and calibration. Naam Jap does not store or send microphone recordings. Calibration keeps recognised phrases locally. Delete them under Settings → Data management → Voice profile. You can revoke microphone access in Android settings.</p>
+        </section>
+        <section class="doc-section">
+          <h2>Account, backups and rankings</h2>
+          <p>We use Cloudflare Workers and D1 to process signed-in requests and store the app records described below. If you choose to share your region, the public profile can include your country, state and district. We use short-lived request counters to limit abuse and a temporary deletion marker to prevent late uploads from recreating records. The database provider may retain recovery copies for up to seven days on the current plan.</p>
+          <p>Google sign-in and Firebase Authentication use your account identifier, email and profile information to identify you and protect your account. If you choose cloud backup, our service stores a compressed copy of your sessions, mantra text, goals and counts. These records may reveal religious beliefs. This backup excludes your profile picture, calibration and microphone recordings. Switching off automatic backup stops future automatic uploads and leaves the existing copy in place.</p>
+          <p>Joining rankings sends completed round counts, times, event identifiers and your selected public details to our service. Other signed-in users can see your chosen name or “Devotee”, optional region, ranks, totals and streaks. We use event records for duplicate detection and unusual activity review. Turning off visibility removes your ranking. Your email and mantra text are not displayed in rankings.</p>
+        </section>
+        <section class="doc-section">
+          <h2>Naam Jap Plus</h2>
+          <p>Google Play handles payment details. For verification and restoration, our service processes purchase tokens, subscription product, status, expiry and your account identifier. Use <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a> to manage billing.</p>
+        </section>
+        <section class="doc-section">
+          <h2>App operation, diagnostics and advertising</h2>
+          <p>Firebase Remote Config helps deliver settings and update notices. Firebase Analytics and Crashlytics process app activity, app and device identifiers, technical details and crash diagnostics to measure use and investigate failures. An account is not required for these services. Google AdMob supports optional rewarded ads. Depending on consent and device settings, its SDK can process identifiers, IP address, ad interactions and diagnostics for ad delivery, measurement and fraud prevention. When available, review choices under Settings → Ad privacy. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+        </section>
+        <section class="doc-section">
+          <h2>Retention and deletion</h2>
+          <p>Practice data stays on the phone until you clear it. Clearing history can keep totals and unfinished rounds. To clear all local practice, use Settings → Data management → Reset all data. Signing out leaves local practice on your phone.</p>
+          <p>We keep account and membership records and saved backups while the account exists. You can <a href="/delete-account/">request account deletion</a> in the app or by email. This removes your account, backup, ranking, event records and purchase associations from our service. Google handles its own billing, advertising and diagnostic records under its service policies. For privacy questions, use the email below.</p>
+        </section>
+        <section class="doc-section">
+          <h2>Earlier versions</h2>
+          <p>The original Android app uses local practice storage without a Naam Jap account or voice counting. It may display native, interstitial and optional rewarded ads. Android can back up app preferences according to your device settings. The new practice file in version 1.1.0 is excluded from Android’s automatic backup. If you update, the app imports previously saved preferences and session history on your phone.</p>
+        </section>
+        <section class="doc-section">
+          <h2>Privacy questions</h2>
+          <p>Contact us if you have a question about your information or believe a child has provided personal information. Please avoid including private practice records in support requests. We update this page as our features and data practices change.</p>
+        </section>
+        <details id="direct-apk">
+          <summary>Earlier Android versions · Privacy policy</summary>
+          <p>Effective November 12, 2026 · com.naamjap.app.naam_jap</p>
         <section class="doc-section" id="overview">
           <h2>1. Developer Information &amp; Overview</h2>
-          <p><strong>Naam Jap</strong> (&ldquo;the App&rdquo;) is a devotional digital Rudraksha Mala and mantra counting application developed and published for Android (<code>com.naamjap.app.naam_jap</code>) and supported by this official website (<a href="https://naamjap.app/">https://naamjap.app/</a>).</p>
+          <p><strong>Naam Jap</strong> (&ldquo;the App&rdquo;) is a devotional digital Rudraksha Mala and mantra counting application developed and published for Android (<code>com.naamjap.app.naam_jap</code>) and supported by this official website (<a href="https://naam-jap-1.netlify.app/">https://naam-jap-1.netlify.app/</a>).</p>
           <p>You do <strong>not</strong> need to create an account, sign in, or provide your name, email address, or phone number to use Naam Jap. Your chanting counts, custom mantras, targets, and reminder schedules are stored locally on your device. To offer the app free of charge and maintain app reliability, Naam Jap integrates Google AdMob (with Google User Messaging Platform consent management) and Google Firebase services (Analytics, Crashlytics, and Remote Config).</p>
           <p>For any privacy questions, contact the developer at <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>.</p>
         </section>
@@ -131,7 +151,7 @@
             <li>Local ad cooldown timestamps and version-update dismissal timestamps.</li>
           </ul>
           <p>The developer does not collect, read, or upload your personal custom mantra text, religious selections, or chanting history to any developer server.</p>
-          <p>In addition, the interactive 3D Rudraksha Mala view runs via a local loopback bridge (<code>127.0.0.1</code>) to load bundled offline 3D assets directly inside the app. It does not load external websites, store web cookies, or track browsing activity.</p>
+          <p>In addition, the interactive Rudraksha Mala view runs via a local loopback bridge (<code>127.0.0.1</code>) to load bundled offline 3D assets directly inside the app. It does not load external websites, store web cookies, or track browsing activity.</p>
         </section>
 
         <section class="doc-section" id="third-party-sdks">
@@ -142,7 +162,7 @@
           <p>Naam Jap uses the Google Mobile Ads SDK (<code>google_mobile_ads</code>) to display advertisements that support free access to the app:</p>
           <ul>
             <li><strong>Ad Placements:</strong> Native advertisements appear on non-chanting screens, interstitial advertisements may appear after a completed session (subject to a cooldown timer and first-session protection), and rewarded video ads are strictly opt-in from Settings when unlocking the temporary Golden Divine theme.</li>
-            <li><strong>Ad-Free Active Chanting Screen:</strong> No advertisements are displayed on the active 3D Rudraksha Mala chanting screen.</li>
+            <li><strong>Ad-Free Active Chanting Screen:</strong> No advertisements are displayed on the active Rudraksha Mala chanting screen.</li>
             <li><strong>Information Processed by AdMob:</strong> Depending on your consent choices and Android settings, Google Mobile Ads may process your Android Advertising ID (<code>AD_ID</code> permission), IP address (used for approximate geographic region and fraud prevention), device model, OS version, and ad impression/click events.</li>
             <li><strong>Consent Management (UMP):</strong> Before loading ads, Naam Jap invokes Google&rsquo;s User Messaging Platform (<code>ConsentManager</code>). In applicable regions (such as the EEA, UK, Switzerland, and relevant U.S. states), you are presented with a consent dialog to choose personalized or non-personalized ads, and you can revisit those preferences anytime under <strong>Settings &rarr; Ad Privacy Choices</strong> when available for your region.</li>
           </ul>
@@ -222,52 +242,39 @@
           <p>If you have any questions about this Privacy Policy, Google AdMob/Firebase disclosures, or your privacy controls, please contact:</p>
           <ul>
             <li><strong>Developer Contact (Naam Jap):</strong> <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a></li>
-            <li><strong>Support Page:</strong> <a href="../support/">https://naamjap.app/support/</a></li>
+            <li><strong>Support Page:</strong> <a href="../support/">https://naam-jap-1.netlify.app/support/</a></li>
           </ul>
         </section>
+        </details>
       </article>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="footer-brand-block">
-        <div class="footer-left">
-          <picture>
-            <source srcset="../logo/appicon-128.webp" type="image/webp" />
-            <img src="../logo/appicon-128.png" alt="Naam Jap icon" class="footer-logo" width="32" height="32" loading="lazy" />
-          </picture>
-          <span>Naam Jap &bull; Your Naam. Your Count. Your Mala.</span>
-        </div>
-        <p class="footer-desc">A calm digital Rudraksha Mala and daily mantra counter app for Android. Built for focused chanting without account sign-ups.</p>
+  <footer>
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+        <p>A digital Rudraksha mala for your daily mantra practice on Android.</p>
+        <a href="/hi/" lang="hi">हिन्दी</a> &nbsp; · &nbsp; <a href="/mr/" lang="mr">मराठी</a> &nbsp; · &nbsp; <a href="/">English</a>
       </div>
-
-      <div class="footer-col">
-        <h4>Resources</h4>
-        <div class="footer-links">
-          <a href="../">Home</a>
-          <a href="../faq/">FAQ</a>
-          <a href="../support/">Support &amp; Contact</a>
-        </div>
+      <div><strong>Explore the app</strong>
+        <a href="/digital-jap-mala/">Digital Jap Mala</a>
+        <a href="/mantra-counter-app/">Mantra Counter</a>
+        <a href="/jap-counter/">Jap Counter</a>
+        <a href="/rudraksha-mala-counter/">Rudraksha Mala</a>
       </div>
-
-      <div class="footer-col">
-        <h4>Legal &amp; Support</h4>
-        <div class="footer-links">
-          <a href="../privacy-policy/">Privacy Policy</a>
-          <a href="../terms/">Terms of Use</a>
-          <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
-        </div>
+      <div><strong>Resources</strong>
+        <a href="/blog/">Chanting guides</a>
+        <a href="/faq/">FAQs</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
       </div>
     </div>
-
-    <div class="footer-bottom">
-      <span>&copy; 2026 Naam Jap. All rights reserved.</span>
-      <span>Google Play Store listing coming soon &bull; Verified contact: <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a></span>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Naam Jap</span>
+      <a href="/privacy-policy/">Privacy policy</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="/terms/">Terms of use</a>
     </div>
   </footer>
-
-  <script src="../script.js"></script>
 </body>
 </html>
-

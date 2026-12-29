@@ -4,27 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>नाम जप (Naam Jap) – डिजिटल जप आणि मंत्र काउंटर अ‍ॅप</title>
-  <meta name="description" content="नाम जप हे दैनंदिन मंत्रजपासाठी शांत डिजिटल रुद्राक्ष माळ आणि जप काउंटर अ‍ॅप आहे. लॉगिनशिवाय 3D रुद्राक्ष माळ, कस्टम मंत्र आणि रोजची साधना नोंदवा." />
-  <link rel="canonical" href="https://naamjap.app/mr/" />
-  <link rel="alternate" hreflang="en" href="https://naamjap.app/" />
-  <link rel="alternate" hreflang="hi" href="https://naamjap.app/hi/" />
-  <link rel="alternate" hreflang="mr" href="https://naamjap.app/mr/" />
-  <link rel="alternate" hreflang="x-default" href="https://naamjap.app/" />
+  <meta name="description" content="नाम जप हे दैनंदिन मंत्रजपासाठी शांत डिजिटल रुद्राक्ष माळ आणि जप काउंटर अ‍ॅप आहे. लॉगिनशिवाय डिजिटल रुद्राक्ष माळ, कस्टम मंत्र आणि रोजची साधना नोंदवा." />
+  <link rel="canonical" href="https://naam-jap-1.netlify.app/mr/" />
+  <link rel="alternate" hreflang="en" href="https://naam-jap-1.netlify.app/" />
+  <link rel="alternate" hreflang="hi" href="https://naam-jap-1.netlify.app/hi/" />
+  <link rel="alternate" hreflang="mr" href="https://naam-jap-1.netlify.app/mr/" />
+  <link rel="alternate" hreflang="x-default" href="https://naam-jap-1.netlify.app/" />
 
   <meta property="og:title" content="नाम जप (Naam Jap) – डिजिटल जप आणि मंत्र काउंटर अ‍ॅप" />
-  <meta property="og:description" content="दैनंदिन नामजपासाठी 3D रुद्राक्ष माळ, कस्टम मंत्र आणि १४ भारतीय भाषांसह अँड्रॉइड अ‍ॅप." />
+  <meta property="og:description" content="दैनंदिन नामजपासाठी डिजिटल रुद्राक्ष माळ, कस्टम मंत्र आणि १४ भारतीय भाषांसह अँड्रॉइड अ‍ॅप." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://naamjap.app/mr/" />
+  <meta property="og:url" content="https://naam-jap-1.netlify.app/mr/" />
   <meta property="og:site_name" content="Naam Jap" />
-  <meta property="og:image" content="https://naamjap.app/logo/appicon.png" />
+  <meta property="og:image" content="https://naam-jap-1.netlify.app/logo/appicon.png" />
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico" />
   <link rel="icon" type="image/png" sizes="128x128" href="../logo/appicon-128.png" />
   <link rel="apple-touch-icon" href="../logo/appicon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css" />
+  <meta name="theme-color" content="#fffcf5" />
+  <link rel="stylesheet" href="/style.css" />
+  <script defer src="/script.js"></script>
 
   <script type="application/ld+json">
   {
@@ -34,29 +33,21 @@
     "inLanguage": "mr",
     "operatingSystem": "Android",
     "applicationCategory": "LifestyleApplication",
-    "url": "https://naamjap.app/mr/",
+    "url": "https://naam-jap-1.netlify.app/mr/",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
   }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">मुख्य मजकुरावर जा</a>
-  <div class="ambient-glow" aria-hidden="true"></div>
-
   <header class="site-header">
-    <div class="header-content">
-      <a href="../mr/" class="logo-brand">
-        <img src="../logo/appicon-128.png" alt="नाम जप लोगो" class="app-logo" width="44" height="44" />
-        <span class="brand-name">Naam <span>Jap</span></span>
-      </a>
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Primary Navigation">
-          <a href="../" class="nav-link">English</a>
-          <a href="../hi/" class="nav-link">हिन्दी</a>
-          <a href="../mr/" class="nav-link active" aria-current="page">मराठी</a>
-          <a href="../support/" class="nav-link">मदत</a>
-        </nav>
-        <span class="badge-app">अधिकृत वेबसाइट</span>
+    <div class="wrap topbar">
+      <a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+      <nav id="nav" aria-label="Main"><a href="/">English</a><a href="/hi/">हिन्दी</a><a href="/mr/" aria-current="page">मराठी</a><a href="/support/">मदत</a></nav>
+      <div class="tools">
+
+        <a class="button primary compact" href="/#screens"><svg class="icon icon-phone" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>ॲप पहा</a>
+        <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon icon-menu" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon icon-close" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
       </div>
     </div>
   </header>
@@ -64,11 +55,6 @@
   <main id="main-content" class="main-content">
     <div class="container">
       <section class="hero-text">
-        <div class="hero-app-showcase">
-          <div class="hero-logo-frame">
-            <img src="../logo/appicon.png" alt="नाम जप अ‍ॅप आयकॉन" class="hero-app-logo" width="128" height="128" />
-          </div>
-        </div>
         <h1>नाम जप (Naam Jap)</h1>
         <p class="tagline">तुमचे नाव. तुमची मोजणी. तुमची माळ.</p>
         <p class="subtext">दररोजच्या नामजपासाठी शांत आणि सोपे डिजिटल रुद्राक्ष माळ अ‍ॅप. कोणतेही खाते न उघडता तुमचा मंत्र आणि जप संख्या निवडा आणि साधनेला सुरुवात करा.</p>
@@ -79,16 +65,13 @@
         </div>
       </section>
 
-      <article class="doc-card" style="max-width:820px; margin:0 auto;">
-        <section class="doc-section">
-          <h2>नाम जप अ‍ॅपची मुख्य वैशिष्ट्ये</h2>
-          <ul>
-            <li><strong>3D रुद्राक्ष माळ अनुभव:</strong> ५४ रुद्राक्ष मण्यांच्या आणि गुरुमण्यांच्या डिजिटल माळेसह प्रत्येक स्पर्शावर सौम्य व्हायब्रेशन (हॅप्टिक फीडबॅक).</li>
-            <li><strong>५ अंगभूत आणि कस्टम मंत्र:</strong> <em>राम राम</em>, <em>ॐ नमः शिवाय</em>, <em>जय श्री राम</em>, <em>राधे राधे</em> व <em>नारायण</em> यांसोबत तुमचा स्वतःचा मंत्रही जतन करता येतो.</li>
-            <li><strong>१०८ आणि कस्टम लक्ष्य:</strong> ११, २१, ५१, १०८, २१६, ५०१ किंवा १००८ यांपैकी एक निवडा किंवा हवी ती संख्या सेट करा.</li>
-            <li><strong>ऑफलाइन जप आणि स्थानिक सुरक्षितता:</strong> तुमचा जप इतिहास आणि साधना स्ट्रीक तुमच्याच मोबाइलवर राहते. सक्रिय जप स्क्रीनवर कोणत्याही जाहिराती दिसत नाहीत.</li>
-            <li><strong>१४ भाषांचा आधार:</strong> मराठी, हिंदी, संस्कृत, गुजराती, बंगाली, तमिळ, तेलुगू, कन्नड, मल्याळम, पंजाबी, ओडिया, आसामी, उर्दू आणि इंग्रजी.</li>
-          </ul>
+      <article class="doc-card">
+        <section class="doc-section showcase">
+          <div>
+            <h2>नवीन ॲपची झलक</h2>
+            <p>प्रत्येक जपाबरोबर कमळाच्या पाकळ्या उघडतात. माळ पूर्ण झाल्यावर पुढच्या स्पर्शाने नवीन माळ सुरू होते.</p><p>राम राम, सीताराम आणि हरे कृष्ण यांसह आठ मंत्रांचे ध्वनिमुद्रण ऐका. तुमचा स्वतःचा मंत्र लिहूनही तुम्ही जप मोजू शकता.</p><p>AI Jap मध्ये हिंदी मॉडेल डाउनलोड केल्यानंतर फोनवरच आवाजावरून जप मोजता येतो. त्यासाठी मायक्रोफोनची परवानगी द्या.</p><p>साधनेत रोजची प्रगती आणि पूर्ण झालेल्या माळा पहा. फोकस मोडमध्ये फक्त मंत्र आणि जपाची संख्या दिसते.</p>
+          </div>
+          <img src="/assets/lotus/mala.webp" width="864" height="1720" alt="नवीन ॲपची झलक" loading="lazy">
         </section>
 
         <section class="doc-section">
@@ -96,27 +79,40 @@
           <ul>
             <li><a href="../mantra-counter-app/">Mantra Counter App</a></li>
             <li><a href="../jap-counter/">Digital Jap Counter</a></li>
-            <li><a href="../rudraksha-mala-counter/">3D Rudraksha Mala Counter</a></li>
+            <li><a href="../rudraksha-mala-counter/">Rudraksha Mala Counter</a></li>
             <li><a href="../privacy-policy/">गोपनीयता धोरण (Privacy Policy)</a></li>
           </ul>
         </section>
 
-        <div class="cta-banner">
-          <h2>अँड्रॉइड APK डाउनलोड करा</h2>
-          <p>आवृत्ती 1.2.0 (32.3 MB) — Google Play Store लिस्टिंग लवकरच येत आहे.</p>
-          <div class="section-actions">
-            <a href="https://github.com/anirudhabhutada/Naam-Jap-/releases/download/v1.2.0/naam-jap-latest.apk" class="pill-cta primary" download="naam-jap-v1.2.0.apk">APK डाउनलोड करा (v1.2.0)</a>
-            <a href="../" class="pill-cta">मुख्य पानावर जा</a>
-          </div>
-        </div>
+        <div class="section-actions"><a href="/#screens" class="pill-cta primary">सर्व स्क्रीन पहा</a></div>
       </article>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-bottom">
-      <span>&copy; 2026 Naam Jap. सर्व हक्क राखीव.</span>
-      <span>संपर्क: <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a></span>
+  <footer lang="en">
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+        <p>A digital Rudraksha mala for your daily mantra practice on Android.</p>
+        <a href="/hi/" lang="hi">हिन्दी</a> &nbsp; · &nbsp; <a href="/mr/" lang="mr">मराठी</a> &nbsp; · &nbsp; <a href="/">English</a>
+      </div>
+      <div><strong>Explore the app</strong>
+        <a href="/digital-jap-mala/">Digital Jap Mala</a>
+        <a href="/mantra-counter-app/">Mantra Counter</a>
+        <a href="/jap-counter/">Jap Counter</a>
+        <a href="/rudraksha-mala-counter/">Rudraksha Mala</a>
+      </div>
+      <div><strong>Resources</strong>
+        <a href="/blog/">Chanting guides</a>
+        <a href="/faq/">FAQs</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Naam Jap</span>
+      <a href="/privacy-policy/">Privacy policy</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="/terms/">Terms of use</a>
     </div>
   </footer>
 </body>

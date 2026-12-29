@@ -3,49 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support &amp; Contact — Naam Jap</title>
-  <meta name="description" content="Official support and contact page for Naam Jap. Get installation help, notification troubleshooting, issue-reporting guidance, or email the developer at pinakmahadev@gmail.com." />
-  <link rel="canonical" href="https://naamjap.app/support/" />
+  <title>Support and contact | Naam Jap</title>
+  <meta name="description" content="Get help with your Naam Jap practice, counting, audio, reminders, privacy and account deletion." />
+  <link rel="canonical" href="https://naam-jap-1.netlify.app/support/" />
 
-  <meta property="og:title" content="Support &amp; Contact — Naam Jap" />
-  <meta property="og:description" content="Need help with the Naam Jap Android app? View troubleshooting steps or contact the developer via email." />
+  <meta property="og:title" content="Support and contact" />
+  <meta property="og:description" content="Get help with your Naam Jap practice, counting, audio, reminders, privacy and account deletion." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://naamjap.app/support/" />
+  <meta property="og:url" content="https://naam-jap-1.netlify.app/support/" />
   <meta property="og:site_name" content="Naam Jap" />
-  <meta property="og:image" content="https://naamjap.app/logo/appicon.png" />
+  <meta property="og:image" content="https://naam-jap-1.netlify.app/logo/appicon.png" />
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico" />
   <link rel="icon" type="image/png" sizes="128x128" href="../logo/appicon-128.png" />
   <link rel="apple-touch-icon" href="../logo/appicon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="../style.css" />
+  <meta name="theme-color" content="#fffcf5" />
+  <link rel="stylesheet" href="/style.css" />
+  <script defer src="/script.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="ambient-glow" aria-hidden="true"></div>
-
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <div class="header-content">
-      <a href="../" class="logo-brand">
-        <picture>
-          <source srcset="../logo/appicon-128.webp" type="image/webp" />
-          <img src="../logo/appicon-128.png" alt="Naam Jap Logo" class="app-logo" width="44" height="44" />
-        </picture>
-        <span class="brand-name">Naam <span>Jap</span></span>
-      </a>
-
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Primary Navigation">
-          <a href="../" class="nav-link">Home</a>
-          <a href="../faq/" class="nav-link">FAQ</a>
-          <a href="../support/" class="nav-link active" aria-current="page">Support</a>
-          <a href="../privacy-policy/" class="nav-link">Privacy</a>
-        </nav>
-        <span class="badge-app">Official Website</span>
+    <div class="wrap topbar">
+      <a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+      <nav id="nav" aria-label="Main"><a href="/">Home</a><a href="/#features">Features</a><a href="/#how-it-works">How it works</a><a href="/blog/">Guides</a><a href="/faq/">FAQ</a></nav>
+      <div class="tools">
+        <a class="support-link" href="/support/">Support</a>
+        <a class="button primary compact" href="/#screens"><svg class="icon icon-phone" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>App screens</a>
+        <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon icon-menu" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon icon-close" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
       </div>
     </div>
   </header>
@@ -55,55 +42,43 @@
       <div class="doc-header">
         <a href="../" class="doc-breadcrumb">&larr; Back to Home</a>
         <h1>Support &amp; Contact</h1>
-        <p class="doc-lead">Need assistance installing Naam Jap, troubleshooting reminders or audio, reporting a bug, or asking a privacy question? Reach us directly by email below.</p>
+        <p class="doc-lead">Find help with the new Android screens, report an issue or ask about your data.</p>
       </div>
 
       <article class="doc-card">
         <section class="doc-section" id="direct-contact">
           <h2>Official Support Contact</h2>
-          <p>You can email the Naam Jap developer regarding installation issues, bug reports, language or translation feedback, accessibility improvements, and privacy inquiries.</p>
+          <p>You can email the Naam Jap developer regarding bug reports, language or translation feedback, accessibility improvements, and privacy inquiries.</p>
 
           <div class="support-contact-box">
             <p><strong>Developer Support Email:</strong></p>
             <div class="support-email-row">
               <a href="mailto:pinakmahadev@gmail.com?subject=Naam%20Jap%20Support%20Inquiry" class="pill-cta primary">Email pinakmahadev@gmail.com</a>
-              <button type="button" id="copyEmailBtn" class="copy-btn">
+              <button type="button" id="copyEmailBtn" data-copy="pinakmahadev@gmail.com" class="copy-btn">
                 <svg class="copy-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
-                <span id="copyEmailText">Copy Email Address</span>
+                <span id="copyEmailText" aria-live="polite">Copy Email Address</span>
               </button>
             </div>
           </div>
         </section>
 
+        <section class="doc-section" id="voice">
+          <h2>AI Jap voice counting</h2>
+          <p>Open AI Jap and choose a mantra. Download the Hindi voice model over a stable connection. When you start listening, allow microphone access. Speech recognition runs on your device.</p>
+          <p>Try a quiet room and a steady pace. For Radhe Radhe, the counter recognises each “Radhe” separately. If the count is off, use Add 1 or Remove 1. Pause listening to take a break.</p>
+          <p>If voice counting is unavailable in your version, manual counting works without microphone access.</p>
+        </section>
         <section class="doc-section" id="troubleshooting">
-          <h2>App Installation &amp; Troubleshooting</h2>
-
-          <h3>Installing the Direct Android APK</h3>
-          <ul>
-            <li>Download the official APK from our <a href="../">Home page</a>.</li>
-            <li>Open the downloaded <code>naam-jap-v1.2.0.apk</code> file from your browser downloads or Android Files app.</li>
-            <li>If prompted on Android, enable &ldquo;Install unknown apps&rdquo; for your browser or file manager in Android Settings for this installation.</li>
-            <li>When our Google Play Store listing becomes live, updates and installs will also be handled directly via Google Play.</li>
-          </ul>
-
-          <h3>Daily Reminder Notifications Not Appearing</h3>
-          <ul>
-            <li>Open Android <strong>Settings &rarr; Apps &rarr; Naam Jap &rarr; Notifications</strong> and verify notifications are allowed (required on Android 13+).</li>
-            <li>Ensure your reminder toggle and scheduled time are turned on inside Naam Jap&rsquo;s Reminders settings.</li>
-            <li>Some phone manufacturers apply aggressive battery optimization that can delay alarms; setting Naam Jap battery usage to Unrestricted can help scheduled local reminders fire on time.</li>
-          </ul>
-
-          <h3>Chant Sound or Vibration Not Working</h3>
-          <ul>
-            <li>Check the sound and haptic toggles inside Naam Jap <strong>Settings</strong>.</li>
-            <li>Ensure your phone is not muted or in Silent/Do Not Disturb mode, and note that instant chant voice playback is bundled for the 5 built-in mantras (Ram Ram, Om Namah Shivaya, Jai Shri Ram, Radhe Radhe, Narayan), while custom user mantras use tap counting and haptic feedback.</li>
-          </ul>
-
-          <h3>Resetting Your Local Data</h3>
-          <p>To clear completed session history or reset all locally saved counters and mantras cleanly, go to <strong>Settings &rarr; Manage Your Data</strong> inside the app.</p>
+          <h2>Chanting and reminders</h2>
+          <h3>Sound and vibration</h3>
+          <p>Choose a recorded mantra and enable Continuous chant in Settings → Sound &amp; effects. Check media volume and the Sound button on the mala. Custom mantras support tap counting without a recording. Adjust vibration separately in Haptic feedback.</p>
+          <h3>Daily reminders</h3>
+          <p>Check the scheduled time in Settings → Daily reminders. Allow notifications for Naam Jap in Android settings. Battery restrictions can delay reminders.</p>
+          <h3>Practice history</h3>
+          <p>Open Sadhana → Jap history to check a date. Clearing history can leave totals and unfinished malas in place. Reset all data in Data management removes local practice. <a href="/delete-account/">Account deletion</a> is separate.</p>
         </section>
 
         <section class="doc-section" id="report-issue">
@@ -112,14 +87,14 @@
           <ul>
             <li>Your device model (for example, Pixel, Samsung Galaxy, Redmi, OnePlus).</li>
             <li>Your Android version (for example, Android 13, 14, or 15).</li>
-            <li>The screen or feature where the issue occurred (Home, 3D Mala, Sadhana, Settings, Reminders, or APK install).</li>
+            <li>The screen or feature where the issue occurred (Home, Mala, Sadhana, Settings, Reminders, or AI Jap).</li>
             <li>Short step-by-step description of what happened and a screenshot if comfortable sharing one.</li>
           </ul>
         </section>
 
         <section class="doc-section" id="privacy-inquiries">
           <h2>Privacy &amp; Data Inquiries</h2>
-          <p>Naam Jap does not create user accounts or store chanting data on developer servers. For full details on local device storage, Google AdMob, Google UMP consent controls, and Firebase SDKs, please read our <a href="../privacy-policy/">Privacy Policy</a> or email <a href="mailto:pinakmahadev@gmail.com?subject=Naam%20Jap%20Privacy%20Inquiry">pinakmahadev@gmail.com</a>.</p>
+          <p>Manual practice works without an account. For versions with optional sign-in, you can <a href="/delete-account/">request account deletion</a>. For full details on local device storage, Google AdMob, Google UMP consent controls, and Firebase SDKs, please read our <a href="../privacy-policy/">Privacy Policy</a> or email <a href="mailto:pinakmahadev@gmail.com?subject=Naam%20Jap%20Privacy%20Inquiry">pinakmahadev@gmail.com</a>.</p>
         </section>
 
         <div class="section-actions">
@@ -130,45 +105,31 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="footer-brand-block">
-        <div class="footer-left">
-          <picture>
-            <source srcset="../logo/appicon-128.webp" type="image/webp" />
-            <img src="../logo/appicon-128.png" alt="Naam Jap icon" class="footer-logo" width="32" height="32" loading="lazy" />
-          </picture>
-          <span>Naam Jap &bull; Your Naam. Your Count. Your Mala.</span>
-        </div>
-        <p class="footer-desc">A calm digital Rudraksha Mala and daily mantra counter app for Android. Built for focused chanting without account sign-ups.</p>
+  <footer>
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+        <p>A digital Rudraksha mala for your daily mantra practice on Android.</p>
+        <a href="/hi/" lang="hi">हिन्दी</a> &nbsp; · &nbsp; <a href="/mr/" lang="mr">मराठी</a> &nbsp; · &nbsp; <a href="/">English</a>
       </div>
-
-      <div class="footer-col">
-        <h4>Resources</h4>
-        <div class="footer-links">
-          <a href="../">Home</a>
-          <a href="../faq/">FAQ</a>
-          <a href="../support/">Support &amp; Contact</a>
-        </div>
+      <div><strong>Explore the app</strong>
+        <a href="/digital-jap-mala/">Digital Jap Mala</a>
+        <a href="/mantra-counter-app/">Mantra Counter</a>
+        <a href="/jap-counter/">Jap Counter</a>
+        <a href="/rudraksha-mala-counter/">Rudraksha Mala</a>
       </div>
-
-      <div class="footer-col">
-        <h4>Legal &amp; Support</h4>
-        <div class="footer-links">
-          <a href="../privacy-policy/">Privacy Policy</a>
-          <a href="../terms/">Terms of Use</a>
-          <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
-        </div>
+      <div><strong>Resources</strong>
+        <a href="/blog/">Chanting guides</a>
+        <a href="/faq/">FAQs</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
       </div>
     </div>
-
-    <div class="footer-bottom">
-      <span>&copy; 2026 Naam Jap. All rights reserved.</span>
-      <span>Google Play Store listing coming soon &bull; Verified contact: <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a></span>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Naam Jap</span>
+      <a href="/privacy-policy/">Privacy policy</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="/terms/">Terms of use</a>
     </div>
   </footer>
-
-  <script src="../script.js"></script>
 </body>
 </html>
-

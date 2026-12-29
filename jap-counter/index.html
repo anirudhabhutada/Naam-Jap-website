@@ -3,24 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Digital Jap Counter App — Track 108 Chants &amp; Streaks | Naam Jap</title>
-  <meta name="description" content="Use Naam Jap as your digital Jap counter app on Android. Track 108-bead mala sessions, daily Sadhana totals, active streaks, and local reminders offline." />
-  <link rel="canonical" href="https://naamjap.app/jap-counter/" />
+  <title>Jap counter and Sadhana | Naam Jap</title>
+  <meta name="description" content="Set a round length, follow your daily goal and look back at the days you practised." />
+  <link rel="canonical" href="https://naam-jap-1.netlify.app/jap-counter/" />
 
-  <meta property="og:title" content="Digital Jap Counter App — Track 108 Chants &amp; Streaks | Naam Jap" />
-  <meta property="og:description" content="Track your daily Naam Jap counts, completed malas, streaks, and local reminders cleanly on Android without creating an account." />
+  <meta property="og:title" content="Jap counter and Sadhana" />
+  <meta property="og:description" content="Set a round length, follow your daily goal and look back at the days you practised." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://naamjap.app/jap-counter/" />
+  <meta property="og:url" content="https://naam-jap-1.netlify.app/jap-counter/" />
   <meta property="og:site_name" content="Naam Jap" />
-  <meta property="og:image" content="https://naamjap.app/logo/appicon.png" />
+  <meta property="og:image" content="https://naam-jap-1.netlify.app/logo/appicon.png" />
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico" />
   <link rel="icon" type="image/png" sizes="128x128" href="../logo/appicon-128.png" />
   <link rel="apple-touch-icon" href="../logo/appicon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css" />
+  <meta name="theme-color" content="#fffcf5" />
+  <link rel="stylesheet" href="/style.css" />
+  <script defer src="/script.js"></script>
 
   <script type="application/ld+json">
   {
@@ -29,8 +28,8 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://naamjap.app/" },
-          { "@type": "ListItem", "position": 2, "name": "Jap Counter", "item": "https://naamjap.app/jap-counter/" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://naam-jap-1.netlify.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Jap Counter", "item": "https://naam-jap-1.netlify.app/jap-counter/" }
         ]
       },
       {
@@ -38,7 +37,7 @@
         "name": "Naam Jap",
         "operatingSystem": "Android",
         "applicationCategory": "LifestyleApplication",
-        "url": "https://naamjap.app/jap-counter/",
+        "url": "https://naam-jap-1.netlify.app/jap-counter/",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
       }
     ]
@@ -46,26 +45,15 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="ambient-glow" aria-hidden="true"></div>
-
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <div class="header-content">
-      <a href="../" class="logo-brand">
-        <picture>
-          <source srcset="../logo/appicon-128.webp" type="image/webp" />
-          <img src="../logo/appicon-128.png" alt="Naam Jap Logo" class="app-logo" width="44" height="44" />
-        </picture>
-        <span class="brand-name">Naam <span>Jap</span></span>
-      </a>
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Primary Navigation">
-          <a href="../" class="nav-link">Home</a>
-          <a href="../blog/" class="nav-link">Guides</a>
-          <a href="../faq/" class="nav-link">FAQ</a>
-          <a href="../support/" class="nav-link">Support</a>
-        </nav>
-        <span class="badge-app">Official Website</span>
+    <div class="wrap topbar">
+      <a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+      <nav id="nav" aria-label="Main"><a href="/">Home</a><a href="/#features">Features</a><a href="/#how-it-works">How it works</a><a href="/blog/">Guides</a><a href="/faq/">FAQ</a></nav>
+      <div class="tools">
+        <a class="support-link" href="/support/">Support</a>
+        <a class="button primary compact" href="/#screens"><svg class="icon icon-phone" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>App screens</a>
+        <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon icon-menu" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon icon-close" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
       </div>
     </div>
   </header>
@@ -76,89 +64,56 @@
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="../">Home</a> <span aria-hidden="true">/</span> <span>Jap Counter</span>
         </nav>
-        <h1>Digital Jap Counter App for Daily Sadhana</h1>
-        <p class="doc-lead">Count every repetition cleanly, track 108-bead mala completions, and maintain daily chanting streaks on Android without hardware clickers or account logins.</p>
+        <h1>Jap counter and Sadhana</h1>
+        <p class="doc-lead">Set a round length, follow your daily goal and look back at the days you practised.</p>
+        <p class="article-meta">Android app preview</p>
       </div>
-
       <article class="doc-card">
-        <section class="doc-section">
-          <h2>Why Use a Dedicated Digital Jap Counter?</h2>
-          <p>Unlike mechanical tally clickers that reset accidentally or lack session history, the <strong>Naam Jap</strong> digital Jap counter records your active round, completed malas, lifetime total, and daily streak right inside your phone&rsquo;s local storage.</p>
-          <ul>
-            <li><strong>Automatic Session Saving:</strong> Pause at count 38 or 76 and return later without losing your place.</li>
-            <li><strong>Sadhana History &amp; Streaks:</strong> View your Total Jap, Completed Malas, Current Streak, Longest Streak, and individual completed sessions with timestamps.</li>
-            <li><strong>Local Daily Reminders:</strong> Set morning or evening local Android notifications so your daily Jap habit stays consistent without any cloud push account.</li>
-            <li><strong>Instant Reset &amp; Data Control:</strong> Clear session history or reset local counters anytime under <em>Settings &rarr; Manage Your Data</em>.</li>
-          </ul>
+        <section class="doc-section showcase">
+          <div><h2>Set a target for one mala</h2><p>Choose 11, 21, 51, 108, 216, 501 or 1,008 repetitions, or enter your own number. A daily goal can include more than one mala.</p></div>
+          <img src="/assets/lotus/target.webp" width="864" height="1720" alt="Set a target for one mala" loading="lazy">
         </section>
-
-        <section class="doc-section">
-          <h2>Sadhana Progress &amp; Session History</h2>
-          <div class="about-visual" style="margin-top:14px;">
-            <picture>
-              <source srcset="../assets/app%20screenshots/screenshot-01.webp" type="image/webp" />
-              <img src="../assets/app%20screenshots/screenshot-01.jpg" alt="Naam Jap digital Jap counter Sadhana screen showing Total Jap, Completed Malas, streaks, and session history" loading="lazy" width="1080" height="2247" />
-            </picture>
-          </div>
+        <section class="doc-section showcase">
+          <div><h2>See your practice over time</h2><p>My Sadhana shows today’s count, time spent chanting and your streak. The weekly chart shows how your practice changes day by day. Set a Sankalp to work towards a longer-term intention.</p></div>
+          <img src="/assets/lotus/sadhana.webp" width="864" height="1720" alt="See your practice over time" loading="lazy">
         </section>
-
-        <section class="doc-section">
-          <h2>Explore More Naam Jap Pages</h2>
-          <ul>
-            <li><a href="../blog/significance-of-108-in-jap/">Understanding the Significance of 108 in Jap Practice</a></li>
-            <li><a href="../blog/what-is-naam-jap/">What Is Naam Jap? A Beginner&rsquo;s Guide</a></li>
-            <li><a href="../mantra-counter-app/">Mantra Counter App Features</a></li>
-            <li><a href="../rudraksha-mala-counter/">3D Rudraksha Mala Counter</a></li>
-          </ul>
+        <section class="doc-section showcase">
+          <div><h2>Return to an earlier session</h2><p>Open Jap history and choose a day on the calendar. Review your counts and completed malas. A partial round carries over so you can continue when you have time.</p></div>
+          <img src="/assets/lotus/history.webp" width="864" height="1720" alt="Return to an earlier session" loading="lazy">
         </section>
-
-        <div class="cta-banner">
-          <h2>Start Counting Your Daily Jap</h2>
-          <p>Download Naam Jap for Android (Version 1.2.0, 32.3 MB). No registration or sign-up required.</p>
-          <div class="section-actions">
-            <a href="https://github.com/anirudhabhutada/Naam-Jap-/releases/download/v1.2.0/naam-jap-latest.apk" class="pill-cta primary" download="naam-jap-v1.2.0.apk">Download Android APK (v1.2.0)</a>
-            <a href="../" class="pill-cta">Back to Homepage</a>
-          </div>
+        <div class="section-actions">
+          <a class="pill-cta primary" href="/#screens">Explore all screens</a>
+          <a class="pill-cta" href="/blog/">Chanting guides</a>
         </div>
       </article>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="footer-brand-block">
-        <div class="footer-left">
-          <img src="../logo/appicon-128.png" alt="Naam Jap icon" class="footer-logo" width="32" height="32" loading="lazy" />
-          <span>Naam Jap &bull; Your Naam. Your Count. Your Mala.</span>
-        </div>
-        <p class="footer-desc">A calm digital Rudraksha Mala and daily mantra counter app for Android. Built for focused chanting without account sign-ups.</p>
+  <footer>
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+        <p>A digital Rudraksha mala for your daily mantra practice on Android.</p>
+        <a href="/hi/" lang="hi">हिन्दी</a> &nbsp; · &nbsp; <a href="/mr/" lang="mr">मराठी</a> &nbsp; · &nbsp; <a href="/">English</a>
       </div>
-      <div class="footer-col">
-        <h4>Product &amp; Guides</h4>
-        <div class="footer-links">
-          <a href="../mantra-counter-app/">Mantra Counter App</a>
-          <a href="../jap-counter/">Jap Counter</a>
-          <a href="../rudraksha-mala-counter/">Rudraksha Mala Counter</a>
-          <a href="../digital-jap-mala/">Digital Jap Mala</a>
-          <a href="../blog/">Guides &amp; Blog</a>
-        </div>
+      <div><strong>Explore the app</strong>
+        <a href="/digital-jap-mala/">Digital Jap Mala</a>
+        <a href="/mantra-counter-app/">Mantra Counter</a>
+        <a href="/jap-counter/">Jap Counter</a>
+        <a href="/rudraksha-mala-counter/">Rudraksha Mala</a>
       </div>
-      <div class="footer-col">
-        <h4>Legal &amp; Support</h4>
-        <div class="footer-links">
-          <a href="../faq/">FAQ</a>
-          <a href="../support/">Support &amp; Contact</a>
-          <a href="../privacy-policy/">Privacy Policy</a>
-          <a href="../terms/">Terms of Use</a>
-          <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
-        </div>
+      <div><strong>Resources</strong>
+        <a href="/blog/">Chanting guides</a>
+        <a href="/faq/">FAQs</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Naam Jap. All rights reserved.</span>
-      <span>Google Play Store listing coming soon &bull; Contact: <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a></span>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Naam Jap</span>
+      <a href="/privacy-policy/">Privacy policy</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="/terms/">Terms of use</a>
     </div>
   </footer>
-  <script src="../script.js"></script>
 </body>
 </html>

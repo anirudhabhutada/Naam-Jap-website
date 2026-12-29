@@ -7,36 +7,30 @@
   <meta name="robots" content="noindex, follow" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="128x128" href="/logo/appicon-128.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#fffcf5" />
   <link rel="stylesheet" href="/style.css" />
+  <script defer src="/script.js"></script>
 </head>
 <body>
-  <div class="ambient-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <div class="header-content">
-      <a href="/" class="logo-brand">
-        <img src="/logo/appicon-128.png" alt="Naam Jap Logo" class="app-logo" width="44" height="44" />
-        <span class="brand-name">Naam <span>Jap</span></span>
-      </a>
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Primary Navigation">
-          <a href="/" class="nav-link">Home</a>
-          <a href="/blog/" class="nav-link">Guides</a>
-          <a href="/faq/" class="nav-link">FAQ</a>
-          <a href="/support/" class="nav-link">Support</a>
-        </nav>
+    <div class="wrap topbar">
+      <a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+      <nav id="nav" aria-label="Main"><a href="/">Home</a><a href="/#features">Features</a><a href="/#how-it-works">How it works</a><a href="/blog/">Guides</a><a href="/faq/">FAQ</a></nav>
+      <div class="tools">
+        <a class="support-link" href="/support/">Support</a>
+        <a class="button primary compact" href="/#screens"><svg class="icon icon-phone" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>App screens</a>
+        <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon icon-menu" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon icon-close" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
       </div>
     </div>
   </header>
 
-  <main class="main-content">
+  <main id="main-content" class="main-content">
     <div class="doc-container">
-      <article class="doc-card" style="text-align:center;">
+      <article class="doc-card missing">
         <p class="section-tag">404 &bull; PAGE NOT FOUND</p>
-        <h1 style="font-family:'Cinzel',serif; margin-bottom:10px;">This Page Could Not Be Found</h1>
-        <p class="doc-lead" style="margin:0 auto 20px auto; max-width:520px;">The page you requested may have been moved or typed incorrectly. Explore Naam Jap&rsquo;s main pages below.</p>
+        <h1>This Page Could Not Be Found</h1>
+        <p class="doc-lead">The page you requested may have been moved or typed incorrectly. Explore Naam Jap&rsquo;s main pages below.</p>
         <div class="section-actions">
           <a href="/" class="pill-cta primary">Go to Homepage</a>
           <a href="/mantra-counter-app/" class="pill-cta">Mantra Counter App</a>
@@ -47,10 +41,30 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-bottom">
-      <span>&copy; 2026 Naam Jap. All rights reserved.</span>
-      <span>Contact: <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a></span>
+  <footer>
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="/"><img src="/assets/lotus.svg" width="48" height="41" alt="">Naam Jap</a>
+        <p>A digital Rudraksha mala for your daily mantra practice on Android.</p>
+        <a href="/hi/" lang="hi">हिन्दी</a> &nbsp; · &nbsp; <a href="/mr/" lang="mr">मराठी</a> &nbsp; · &nbsp; <a href="/">English</a>
+      </div>
+      <div><strong>Explore the app</strong>
+        <a href="/digital-jap-mala/">Digital Jap Mala</a>
+        <a href="/mantra-counter-app/">Mantra Counter</a>
+        <a href="/jap-counter/">Jap Counter</a>
+        <a href="/rudraksha-mala-counter/">Rudraksha Mala</a>
+      </div>
+      <div><strong>Resources</strong>
+        <a href="/blog/">Chanting guides</a>
+        <a href="/faq/">FAQs</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:pinakmahadev@gmail.com">pinakmahadev@gmail.com</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Naam Jap</span>
+      <a href="/privacy-policy/">Privacy policy</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="/terms/">Terms of use</a>
     </div>
   </footer>
 </body>
