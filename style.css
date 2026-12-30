@@ -355,6 +355,9 @@ footer { border-top:1px solid var(--line); background:var(--paper); font-size:.9
   .hint { left:104% }
   .close { right:5px }
 }
+@media (max-width:420px) {
+  .hero-actions .button { padding-inline:12px; gap:6px; font-size:.875rem }
+}
 @media (max-width:389px) {
   .hero-actions .button { font-size:.86rem; padding-inline:12px }
   .benefits { font-size:.735rem }
@@ -371,7 +374,7 @@ footer { border-top:1px solid var(--line); background:var(--paper); font-size:.9
   .topbar .brand img { width:24px }
   .compact { padding-inline:8px; font-size:13px }
   .hint { display:none }
-  .hero-actions .button { font-size:.81rem; padding-inline:10px }
+  .hero-actions .button { width:100%; max-width:265px }
   .benefits { font-size:.7rem }
 }
 @media (prefers-reduced-motion:reduce) {
